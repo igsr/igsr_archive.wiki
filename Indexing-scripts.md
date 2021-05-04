@@ -25,14 +25,14 @@ It means that this particular sample accession id (`SAMEA2031116`) does not have
 The population information for these samples can be added later using a helper script named `add_missing_pop.py`.
 
 This script is run by doing:
+
 `add_missing_pop.py -i 1000genomes_pilot1.sequence.index --host mysql-igsr-web -u g1kro -P 4641 -d igsr_website_v2`
 
 Where:
 
 * `-i` is the sequence index generated using `create_seq_index.py` without population information
-* `--host` , `--u`, `-P` and `-d` are the connection details for the MYSQL `IGSR website` database containing the population information
+* `--host` , `-u`, `-P` and `-d` are the connection details for the MYSQL `IGSR website` database containing the population information
 for the relevant samples
-
 
 ## Analysis index
 The script used to create an analysis index is named `create_analysis_index`, it is run in the following way:
