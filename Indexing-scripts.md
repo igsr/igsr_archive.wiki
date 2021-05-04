@@ -22,7 +22,16 @@ If you see a warning similar to:
 `INFO:__main__:No population defined for SAMEA2031116. Will be set to 'NA'`
 
 It means that this particular sample accession id (`SAMEA2031116`) does not have a population defined in the ENA and that the population column will be set to `NA` for this index record.
-The population information for these samples can be added a posteriori by using a helper script named ``. This script is run by doing:
+The population information for these samples can be added later using a helper script named `add_missing_pop.py`.
+
+This script is run by doing:
+`add_missing_pop.py -i 1000genomes_pilot1.sequence.index --host mysql-igsr-web -u g1kro -P 4641 -d igsr_website_v2`
+
+Where:
+
+* `-i` is the sequence index generated using `create_seq_index.py` without population information
+* `--host` , `--u`, `-P` and `-d` are the connection details for the MYSQL `IGSR website` database containing the population information
+for the relevant samples
 
 
 ## Analysis index
