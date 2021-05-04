@@ -1,4 +1,3 @@
-# Indexing scripts
 This page shows how to run the scripts to generate two types of indexes:
 
 _Sequence_ and _analysis_ indexes
